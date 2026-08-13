@@ -1,0 +1,5 @@
+{
+  "display_name": "Ethereum WBTC/WETH Exact LP",
+  "description": "Exact-binding Uniswap V3 WBTC/WETH 0.05% LP dashboard with attestation, risk, position, and manual no-swap teardown visibility.",
+  "icon": "🔒"
+}

@@ -1,0 +1,58 @@
+{
+  "chain": "ethereum",
+  "chain_id": 1,
+  "protocol": "uniswap_v3",
+  "pool": "0x4585fe77225b41b697c938b018e2ac67ac5a20c0",
+  "fee_tier": 500,
+  "base_token": "WBTC",
+  "base_token_address": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+  "quote_token": "WETH",
+  "quote_token_address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "portfolio_pct": "0.10",
+  "max_exposure_pct": "0.10",
+  "range_half_width_pct": "0.10",
+  "stop_loss_pct": "0.001",
+  "max_slippage_bps": 50,
+  "time_horizon_hours": 8760,
+  "teardown_policy": "MANUAL",
+  "binding_attestations": {
+    "pool": {
+      "fingerprint": "5548a0fdfbe8e4b993e250b21bac7db12e0560f7567a65b1d5bf7b781d6b3a38",
+      "status": "VERIFIED",
+      "version": 1
+    },
+    "tokens": {
+      "fingerprint": "3dc08d6019cbdf84b4b8d47f2a503c2a1e4fbbc1b0142b8e7250ccf82702b11c",
+      "status": "VERIFIED",
+      "version": 1
+    },
+    "yield_source_pool": {
+      "fingerprint": "acc1814efd06170c2bb4bd739fc08c0afd2ce05884ccc6b85e8330acd396dc63",
+      "status": "VERIFIED",
+      "version": 1
+    }
+  },
+  "opportunity_id": "5b0b09d9-29b9-468b-b0bd-23efde28e414",
+  "canonical_source": "defillama:d59a5728-d391-4989-86f6-a94e11e0eb3b",
+  "token_funding": [
+    {
+      "symbol": "WBTC",
+      "address": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "chain": "ethereum",
+      "amount": "200",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "WETH",
+      "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "chain": "ethereum",
+      "amount": "200",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": "1",
+    "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "20"
+  },
+  "force_action": ""
+}
